@@ -1,0 +1,30 @@
+{% extends 'restweb/base.html' %}
+{% block title %}Tamarind Table | Contact Us{% endblock %}
+{% block content %}
+<main>
+  <h1 class="page-title">Contact Us</h1>
+  <p class="page-intro">We'd love to see you. Get in touch or stop by.</p>
+  <section class="contact-wrap">
+    <article class="card contact-info">
+      <h2>Visit Us</h2>
+      <p><strong>Address</strong><br>18 Marina Road<br>Mylapore, Chennai, Tamil Nadu</p>
+      <p><strong>Phone</strong><br><a href="tel:+914455550123">+91 44 5555 0123</a></p>
+      <p><strong>Email</strong><br><a href="mailto:hello@tamarindtable.example">hello@tamarindtable.example</a></p>
+      <p><strong>Hours</strong><br>Mon – Fri: 12 pm – 10 pm<br>Sat: 12 pm – 11 pm<br>Sun: 12 pm – 9 pm</p>
+    </article>
+    <article class="card contact-form">
+      <h2>Book a Table</h2>
+      <form action="mailto:hello@tamarindtable.example" method="post" enctype="text/plain">
+        <label for="name">Name</label><input id="name" name="name" required>
+        <label for="email">Email</label><input id="email" name="email" type="email" required>
+        <label for="guests">Number of guests</label><input id="guests" name="guests" type="number" min="1" max="20" required>
+        <label for="message">Message</label><textarea id="message" name="message" rows="4"></textarea>
+        <button type="submit">Request a Table</button>
+      </form>
+    </article>
+  </section>
+</main>
+{% endblock %}
+
+
+

@@ -1,0 +1,20 @@
+{% extends 'restweb/base.html' %}
+{% load static %}
+{% block title %}Tamarind Table | Menu{% endblock %}
+{% block content %}
+<main>
+  <h1 class="page-title">Our Menu</h1>
+  <p class="page-intro">A few kitchen favorites, made fresh and served with care.</p>
+  <section class="grid grid-4">
+    <article class="item"><img src="{% static 'images/butter-chicken.jpg' %}" alt="House butter chicken"><h2>House Butter Chicken</h2><p>Slow-cooked tomato, cream, fenugreek, warm naan.</p><span class="price">₹420</span></article>
+    <article class="item"><img src="{% static 'images/market-samosas.jpg' %}" alt="Market samosas"><h2>Market Samosas</h2><p>Spiced potato, crisp pastry, tamarind and mint.</p><span class="price">₹220</span></article>
+    <article class="item"><img src="{% static 'images/tandoor-naan.jpg' %}" alt="Tandoor naan"><h2>Tandoor Garden Naan</h2><p>Charred greens, garlic butter, a squeeze of lime.</p><span class="price">₹190</span></article>
+    <article class="item"><img src="{% static 'images/hero-table.jpg' %}" alt="Seasonal garden bowl"><h2>Seasonal Garden Bowl</h2><p>Fresh vegetables, grains, herbs and house dressing.</p><span class="price">₹260</span></article>
+    <article class="item"><img src="{% static 'images/dining-room.jpg' %}" alt="A meal shared around the table"><h2>Family Table Thali</h2><p>A generous selection of today's kitchen favorites.</p><span class="price">₹380</span></article>
+    <article class="item"><img src="{% static 'images/market-samosas.jpg' %}" alt="Freshly made snack with chutney"><h2>Chutney Snack Plate</h2><p>Small bites, house chutneys, and something crunchy.</p><span class="price">₹180</span></article>
+    <article class="item"><img src="{% static 'images/butter-chicken.jpg' %}" alt="Rich curry with herbs"><h2>Slow-Cooked Curry</h2><p>Today's rich, aromatic curry with your choice of bread.</p><span class="price">₹320</span></article>
+    <article class="item"><img src="{% static 'images/tandoor-naan.jpg' %}" alt="Freshly baked naan"><h2>Garlic Butter Naan</h2><p>Soft, tandoor-baked bread brushed with garlic butter.</p><span class="price">₹90</span></article>
+  </section>
+</main>
+{% endblock %}
+

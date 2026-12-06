@@ -1,0 +1,40 @@
+{% load static %}
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Tamarind Table serves warm, generous Indian cooking in a welcoming neighborhood setting.">
+  <title>{% block title %}Tamarind Table{% endblock %}</title>
+  <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="{% url 'home' %}" aria-label="Tamarind Table home">
+      <svg class="logo-icon" viewBox="0 0 100 100" aria-hidden="true">
+        <circle cx="50" cy="50" r="43" fill="none" stroke="currentColor" stroke-width="5"/>
+        <path d="M29 34h42M50 34v42M38 76h24" fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round"/>
+        <circle cx="72" cy="68" r="6" fill="#e8a33d"/>
+      </svg>
+      <span class="logo-text">TAMARIND TABLE</span>
+    </a>
+  </header>
+  <nav class="main-nav" aria-label="Main navigation">
+    <a href="{% url 'home' %}">Home</a>
+    <a href="{% url 'menu' %}">Menu</a>
+    <a href="{% url 'administration' %}">Administration</a>
+    <a href="{% url 'contact' %}">Contact Us</a>
+  </nav>
+  {% block content %}{% endblock %}
+  <footer class="site-footer">
+    <div class="footer-top">
+      <div class="footer-logo" aria-hidden="true"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="43" fill="none" stroke="currentColor" stroke-width="5"/><path d="M29 34h42M50 34v42M38 76h24" fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round"/><circle cx="72" cy="68" r="6" fill="#e8a33d"/></svg></div>
+      <hr>
+    </div>
+    <p class="credit">Fresh from our kitchen, shared with care.</p>
+  </footer>
+</body>
+</html>
+
+
+

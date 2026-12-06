@@ -1,0 +1,41 @@
+{% extends 'restweb/base.html' %}
+{% load static %}
+{% block title %}Tamarind Table | Home{% endblock %}
+{% block content %}
+<main>
+  <section class="banner">
+    <div class="banner-copy">
+      <p class="banner-kicker">A warm welcome, every day</p>
+      <h1>Good food brings us together.</h1>
+      <p>Come in for slow-cooked favorites, fresh-from-the-tandoor breads, and a table where everyone belongs.</p>
+      <a class="banner-button" href="{% url 'menu' %}">Explore our menu</a>
+    </div>
+  </section>
+  <section class="cards" aria-label="Restaurant highlights">
+    <article class="card">
+      <h2>Our New Menu</h2>
+      <img src="{% static 'images/butter-chicken.jpg' %}" alt="Creamy curry served with fresh herbs">
+      <p>Comforting classics and bright seasonal plates, prepared fresh in our kitchen.</p>
+      <a href="{% url 'menu' %}">See our menu →</a>
+    </article>
+    <article class="card">
+      <h2>Book a Table</h2>
+      <img src="{% static 'images/market-samosas.jpg' %}" alt="Golden samosas with chutney">
+      <p>Save a seat for lunch, dinner, or a long meal with your favorite people.</p>
+      <a href="{% url 'contact' %}">Plan your visit →</a>
+    </article>
+    <article class="card">
+      <h2>Opening Hours</h2>
+      <img src="{% static 'images/dining-room.jpg' %}" alt="Warmly lit restaurant dining room">
+      <p>Drop in for something delicious. Our kitchen is open every day.</p>
+      <ul class="hours"><li>Mon – Fri: 12 pm – 10 pm</li><li>Saturday: 12 pm – 11 pm</li><li>Sunday: 12 pm – 9 pm</li></ul>
+    </article>
+  </section>
+  <section class="welcome-note">
+    <span class="eyebrow">Made to be shared</span>
+    <h2>A little spice. A lot of heart.</h2>
+    <p>From the first warm naan to the last cup of chai, we make room for good food and good company.</p>
+  </section>
+</main>
+{% endblock %}
+
